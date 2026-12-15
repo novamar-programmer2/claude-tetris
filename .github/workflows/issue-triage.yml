@@ -56,6 +56,8 @@ jobs:
                - **Riesgos / casos borde:** a considerar.
                - **Información faltante:** preguntas al autor, si las hay.
 
+            Formato: todo lo que comentes debe estar en Markdown compatible con GitHub (GFM): encabezados `##`, listas con `-`, **negritas**, `código en línea`, bloques de código con triple acento grave y lenguaje (```js), tablas GFM y referencias a archivos/líneas como `game.js:42`. Evita HTML salvo el comentario marcador `<!-- claude-triage -->`.
+
             No modifiques código, no crees ramas ni PRs. Solo etiquetas y el comentario.
           claude_args: |
             --allowedTools "Read,Grep,Glob,Bash(gh issue view:*),Bash(gh issue edit:*),Bash(gh issue comment:*),Bash(gh label list:*),Bash(gh label create:*)"
